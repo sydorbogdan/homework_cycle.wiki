@@ -16,5 +16,5 @@
 
 [NLTK](https://www.nltk.org/) - це провідна платформа  для роботи з даними людської мови з широким набом інструментів. 
 
-[Statsmodels](https://www.statsmodels.org/stable/index.html) - це модуль Python, який дозволяє користувачеві вивчати дані, оцінювати статистичні моделі та проводити статистичні тести. 
-Джерело:https://www.crayondata.com/blog/ten-handy-python-libraries-for-aspiring-data-scientists/
+[Statsmodels](https://www.statsmodels.org/stable/index.html) - це модуль Python, який дозволяє користувачеві вивчати дані, оцінювати статистичні моделі та проводити статистичні тести.
+[Джерело](https://www.crayondata.com/blog/ten-handy-python-libraries-for-aspiring-data-scientists/)
