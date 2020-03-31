@@ -42,7 +42,7 @@ headers = {
 
     'x-rapidapi-host': "coronavirus-monitor.p.rapidapi.com", 
 
-    'x-rapidapi-key': "f34e347e05msha354cec5624fc49p1739cajsn490b038d2abc" 
+    'x-rapidapi-key': "******************************************" 
 
 } 
 
