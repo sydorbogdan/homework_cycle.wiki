@@ -2,7 +2,7 @@
 
 Розробити програмне забезпечення, яке прогнозує розвиток вірусної інфекції в певній країні на основі зібраних даних. 
 
-## ### 1.6  
+## 1.6  
 
 Цей API надає інформацію про коронавірус в реальному часі. Він моніторить worldometer, cdc.gov і Johns Hopkins і вибирає найвідповіднішу інформацію. 
 
@@ -30,7 +30,8 @@
 
 ***
 
-`import requests 
+`
+import requests 
 
 
 url = "https://coronavirus-monitor.p.rapidapi.com/coronavirus/cases_by_particular_country.php" 
